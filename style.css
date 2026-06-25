@@ -1,0 +1,186 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #222;
+  padding: 24px 16px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+/* SEARCH */
+.search-wrap {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.search-wrap input {
+  width: 100%;
+  padding: 10px 40px 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.search-wrap input:focus {
+  border-color: #888;
+}
+
+.search-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  pointer-events: none;
+  font-size: 1.1rem;
+}
+
+/* COUNTRY LIST */
+.country-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 14px;
+}
+
+.country-card img.flag {
+  width: 110px;
+  height: 75px;
+  object-fit: cover;
+  border: 1px solid #eee;
+  background: #f5f5f5;
+}
+
+.card-info { flex: 1; }
+
+.card-info h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.card-info p {
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 2px;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 7px 18px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  border: 2px solid #1a0dab;
+  border-radius: 4px;
+  background: #fff;
+  color: #1a0dab;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #eef;
+}
+
+/* DETAIL VIEW */
+#detailView { display: none; }
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #1a0dab;
+  cursor: pointer;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.detail-top {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.flag-wrap img {
+  width: 240px;
+  height: 160px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+}
+
+.detail-info p {
+  font-size: 0.92rem;
+  margin-bottom: 7px;
+}
+
+.detail-info p span.label {
+  font-weight: 600;
+}
+
+/* NEIGHBOURS */
+.neighbours-section {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 16px;
+}
+
+.neighbours-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.neighbour-card {
+  width: 100px;
+  text-align: center;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.neighbour-card img {
+  width: 80px;
+  height: 52px;
+  object-fit: cover;
+}
+
+.neighbour-card p {
+  font-size: 0.75rem;
+  margin-top: 5px;
+}
+
+/* STATES */
+.loading, .no-results, .no-neighbours {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  padding: 20px;
+  background: #fff5f5;
+  border-radius: 6px;
+}
