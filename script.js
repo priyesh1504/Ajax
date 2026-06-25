@@ -4,8 +4,6 @@ const HEADERS = { 'Authorization': 'Bearer ' + API_KEY };
 
 let allCountries = [];
 
-/* ---------------- HELPERS ---------------- */
-
 function getName(c) { return c.names?.common ?? ''; }
 function getFlag(c) { return c.flag?.url_png ?? c.flag?.url_svg ?? ''; }
 function getCode(c) { return c.codes?.alpha_3 ?? ''; }
@@ -88,8 +86,6 @@ async function fetchAllCountries() {
   return all;
 }
 
-/* ---------------- INIT ---------------- */
-
 async function init() {
   try {
     allCountries = (await fetchAllCountries())
@@ -102,7 +98,7 @@ async function init() {
   }
 }
 
-/* ---------------- LIST ---------------- */
+/*LIST*/
 
 function renderCountries(countries) {
   const container = document.getElementById('countryList');
@@ -143,8 +139,6 @@ function filterCountries() {
     q ? allCountries.filter(c => getName(c).toLowerCase().includes(q)) : allCountries
   );
 }
-
-/* ---------------- VIEW SWITCH ---------------- */
 
 function showList() {
   document.getElementById('detailView').style.display = 'none';

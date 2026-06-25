@@ -99,8 +99,6 @@ h1 {
 .btn:hover {
   background: #eef;
 }
-
-/* DETAIL VIEW */
 #detailView { display: none; }
 
 .back-link {
@@ -136,8 +134,6 @@ h1 {
 .detail-info p span.label {
   font-weight: 600;
 }
-
-/* NEIGHBOURS */
 .neighbours-section {
   border: 1px solid #ddd;
   border-radius: 6px;
@@ -169,8 +165,6 @@ h1 {
   font-size: 0.75rem;
   margin-top: 5px;
 }
-
-/* STATES */
 .loading, .no-results, .no-neighbours {
   text-align: center;
   padding: 20px;
